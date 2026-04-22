@@ -80,6 +80,13 @@
 1. **README.md** - Complete project documentation
 2. **START_HERE.md** - Quick start guide with step-by-step instructions
 3. **PROJECT_SUMMARY.md** - This file
+4. **tomato_gan.ipynb** - Jupyter Notebook for Tomato GAN tasks
+
+### Tomato GAN Implementation ✅
+- **Task 1**: Dataset exploration and augmentation (Resize to 64x64, Normalization).
+- **Task 2**: Tuning learning rate ratio (LR_DISC=0.0004, LR_GEN=0.0001) and monitoring for Mode Collapse.
+- **Task 3**: Evolution visualization saving images every 5 epochs and comparing Epoch 1 vs Epoch 50.
+- **Task 4**: Conditional GAN with label embeddings for Healthy vs Diseased leaf types.
 
 ---
 

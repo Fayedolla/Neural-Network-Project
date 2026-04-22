@@ -197,4 +197,17 @@ For the report, test at least **5 combinations** for each algorithm showing:
 ✅ Responsive design
 ✅ Real-time visualization
 
+### 🍅 Tomato GAN Task (New!)
+A Jupyter Notebook `tomato_gan.ipynb` has been added to address practical tasks involving the PlantVillage Tomato dataset and Generative Adversarial Networks (GANs).
+
+**Tasks covered in the notebook:**
+1. **Dataset Exploration**: Data augmentation and visualization of the Tomato dataset.
+2. **Learning Rate Tuning**: Experimenting with different learning rates for Generator and Discriminator.
+3. **Visualizing Evolution**: Tracking GAN progress from noise to recognizable shapes over 50 epochs.
+4. **Conditional GAN**: Implementation of label embeddings to generate specific leaf types ("Healthy" vs "Diseased").
+
+To run the notebook:
+```bash
+jupyter notebook tomato_gan.ipynb
+```
 
